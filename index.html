@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MD Abdulla | Student & Python Learner</title>
+  <meta name="description" content="Portfolio of MD Abdulla, a Class 9 student learning Python and web development.">
+  <meta property="og:title" content="MD Abdulla | Student & Python Learner">
+  <meta property="og:description" content="Class 9 student learning Python and building small projects. See what I'm making.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f6f3ea">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="MD Abdulla, home">abdulla<span>.</span></a>
+      <div class="nav-right">
+        <div class="nav-links" id="nav-links">
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#goals">Goals</a>
+          <a class="nav-link nav-cta" href="#contact">Say hi</a>
+        </div>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode"><span aria-hidden="true"></span></button>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hello">Hey, I'm</p>
+          <h1>MD <span class="scribble">Abdulla<svg viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12c40-10 70 6 110-2s80 4 110-3 50 3 74-1" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span></h1>
+          <p class="hero-role">Class 9 student. Python learner. Builder of small things.</p>
+          <p class="hero-text">I like figuring out how programs work, then breaking them and building them again. Right now I'm learning Python and getting started with websites.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">See my work</a>
+            <a class="btn btn-ghost" href="#contact">Contact me</a>
+          </div>
+          <p class="hero-status"><span class="pulse"></span> Learning Python right now</p>
+        </div>
+
+        <div class="hero-photo">
+          <div class="photo-ring">
+            <img class="avatar" src="assets/profile.jpg" alt="Photo of MD Abdulla" width="400" height="400" onerror="this.onerror=null;this.src='assets/profile-placeholder.svg'">
+          </div>
+          <span class="sticker sticker-a">print("hello")</span>
+          <span class="sticker sticker-b">Class 9</span>
+          <svg class="doodle doodle-star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3v34M3 20h34M8 8l24 24M32 8L8 32" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="section-title">
+          <h2>A bit about me</h2>
+          <span class="note">(the short version)</span>
+        </div>
+        <div class="about-body">
+          <p class="lead">I'm Abdulla, and I'm in Class 9. I got curious about how apps and games are made, so I started learning to code.</p>
+          <p>I'm just starting out, and I'm not going to pretend otherwise. What I do have is a habit of trying things, getting stuck, searching for answers and trying again. This site is where I keep what I build along the way.</p>
+          <ul class="facts">
+            <li><b>Studying</b> Class 9</li>
+            <li><b>Learning</b> Python, HTML, CSS, JS</li>
+            <li><b>Into</b> Games and how things work</li>
+            <li><b>Find me on</b> <a href="https://github.com/abdulla20180409322-boop" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tinted" id="skills">
+      <div class="container">
+        <div class="section-title">
+          <h2>What I'm learning</h2>
+          <span class="note">dots = how far along I am</span>
+        </div>
+        <div class="skills-grid">
+          <article class="skill"><span class="skill-icon green">Py</span><h3>Python</h3><p>Variables, loops, functions, small games.</p><div class="dots" role="img" aria-label="2 out of 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div></article>
+          <article class="skill"><span class="skill-icon orange">&lt;/&gt;</span><h3>HTML</h3><p>Building the structure of a page.</p><div class="dots" role="img" aria-label="2 out of 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div></article>
+          <article class="skill"><span class="skill-icon blue">{ }</span><h3>CSS</h3><p>Colours, layout and making it look good.</p><div class="dots" role="img" aria-label="2 out of 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div></article>
+          <article class="skill"><span class="skill-icon yellow">JS</span><h3>JavaScript</h3><p>Just getting started with interactivity.</p><div class="dots" role="img" aria-label="1 out of 5"><i class="on"></i><i></i><i></i><i></i><i></i></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-title">
+          <h2>Things I've made</h2>
+          <a class="inline-link" href="https://github.com/abdulla20180409322-boop" target="_blank" rel="noopener noreferrer">all on GitHub →</a>
+        </div>
+        <div class="projects-grid">
+          <article class="project">
+            <a class="project-shot" href="https://github.com/abdulla20180409322-boop/game-.py" target="_blank" rel="noopener noreferrer" aria-label="Open the Python game repository on GitHub">
+              <!-- Add a screenshot: <img src="assets/projects/game.png" alt="Screenshot of my game"> -->
+              <div class="code-window" aria-hidden="true"><div class="code-bar"><i></i><i></i><i></i><span>game.py</span></div><pre><span class="c">1</span> <span class="k">def</span> <span class="f">play</span>():
+<span class="c">2</span>     <span class="k">while</span> playing:
+<span class="c">3</span>         <span class="s">"have fun"</span></pre></div>
+            </a>
+            <div class="project-info">
+              <span class="tag">Python</span>
+              <h3>My Python game</h3>
+              <p>My first game, written in Python. <!-- EDIT: write 1-2 lines on how it works, e.g. "Guess the number in 5 tries. Uses random, loops and if/else." --></p>
+              <a class="btn btn-small" href="https://github.com/abdulla20180409322-boop/game-.py" target="_blank" rel="noopener noreferrer">View code ↗</a>
+            </div>
+          </article>
+
+          <article class="project project-next">
+            <div class="next-inner">
+              <span class="next-plus" aria-hidden="true">+</span>
+              <h3>Next project</h3>
+              <p>Something new is being built. Check back soon.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tinted" id="goals">
+      <div class="container">
+        <div class="section-title">
+          <h2>What's next</h2>
+          <span class="note">my goals, not brags</span>
+        </div>
+        <ol class="goals">
+          <li><span>1</span><div><h3>Get solid at Python</h3><p>Functions, lists, files and a few more small projects.</p></div></li>
+          <li><span>2</span><div><h3>Build real websites</h3><p>Finish learning HTML, CSS and JavaScript properly.</p></div></li>
+          <li><span>3</span><div><h3>Earn my first certificate</h3><p>Finish a free online course and add it here.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <h2>Let's talk</h2>
+          <p>Want to chat about coding, share an idea or just say hello? Drop a message.</p>
+          <div class="contact-links" id="contact-links">
+            <a href="https://github.com/abdulla20180409322-boop" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+          <input type="text" name="botcheck" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© <span id="year"></span> MD Abdulla</span>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</body>
+</html>
